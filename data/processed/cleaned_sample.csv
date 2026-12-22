@@ -1,0 +1,4 @@
+,gene_id,expression_level,p_value,tissue
+0,BRCA1,12.5,0.001, BREAST
+1,TP53,8.2,0.045, LUNGS
+2,MYC,15.01,0.0003,COLON
